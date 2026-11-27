@@ -1,0 +1,16 @@
+# Python generated files
+__pycache__/
+*.pyc
+
+# Generated data files
+*.json
+
+# Local exercise text files
+*.txt
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
